@@ -85,8 +85,8 @@ export const guarantee = {
 export const finalCta = {
   title: "Comece hoje a transformar a performance do seu filho",
   subtitle: "Acesso imediato a todo o método, guias e bônus.",
-  price: "R$297",
-  installment: "ou 3x de R$99",
+  price: "Em breve",
+  installment: "Em breve",
   cta: "Garantir meu acesso agora",
   note: "Pagamento 100% seguro · Garantia de 7 dias · Acesso imediato",
   includes: [
